@@ -4,7 +4,7 @@ The following is a concept of what the world edit system might look like.
 ## Commands
 
 ### Palettes
-Blocks for world edit operations are selected by selecting palettes.
+Blocks for world edit operations are selected by selecting palettes. Palette selections are highlighted (particles?) continuously to make the selection clear to the user.
 
 ***
 
