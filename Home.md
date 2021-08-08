@@ -1,6 +1,5 @@
-Welcome to the we wiki!
-
 # Concept
+The following is a concept of what the world edit system might look like.
 
 ## Commands
 
