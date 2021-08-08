@@ -11,7 +11,7 @@ Blocks for world edit operations are selected by selecting palettes.
 
 `//palette`
 
-Requires the user to select the two corners of an area of the world to use as palette. Blocks in this selection will be used for all world edit operations. The palette can be saved using //palette save <name>. The palette currently in memory has the name `m`.
+Requires the user to select the two corners of an area of the world to use as palette. Blocks in this selection will be used for all world edit operations. The palette can be saved using //palette save <name>. The palette currently in memory has the name `m`. Note that this palette can be edited simply by changing the blocks in the selection. You don't have to call `//palette` again.
 
 ***
 
