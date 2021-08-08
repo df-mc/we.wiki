@@ -1,5 +1,5 @@
 # Concept
-The following is a concept of what the world edit system might look like.
+The following is a concept of what the world edit system might look like. None of this is currently set in stone: This document is expected to have changes.
 
 ## Commands
 
